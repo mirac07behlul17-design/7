@@ -1,0 +1,163 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    list-style: none;
+}
+.container{
+    max-width: 90%;
+    margin: 0 auto;
+}
+.nav-top{
+    background-color: black;
+}
+.nav{
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.nav-top div{
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+nav-button{
+    font-weight: 700px
+ ;
+ font-size: 20px;
+ background-color: #f1a900;
+padding: 25px 30px;
+border: 1px solid transparent;
+}
+ul{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 101px;
+}
+nav{
+    background-color: #222222;
+    color: white;
+    padding: 14px 0;
+}
+main{
+    background-image: url(026b441a88dfc0194633755f033f7f553dfded55.png);
+    height: 90vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+   
+}
+h1{
+    background-color:  #F1A90054;
+;
+display: flex;
+justify-content: center;
+font-family: Inter;
+font-weight: 700px;
+
+
+position: absolute;
+width: 966px;
+height: 202px;
+left: 263px;
+top: 579px;
+
+background: rgba(241, 169, 0, 0.33);
+border-radius: 10px;
+
+
+
+
+
+}
+.PC{
+    background-color: #f1a900;
+    font-size: 40px;
+    display: flex;
+    font-weight: 700;
+    justify-content: center;
+    padding: 25px 44px;
+    width: 248px;
+    align-items: center;
+    color: white;
+    
+
+position: absolute;
+width: 235px;
+height: 73px;
+left: 453px;
+top: 475px;
+
+background: #F1A900;
+
+}
+.CONSOLE{
+    
+    background-color: #f1a900;
+    font-size: 40px;
+    display: flex;
+    font-weight: 700;
+    justify-content: center;
+    padding: 25px 44px;
+    width: 248px;
+    align-items: center;
+  color: white;
+  
+
+position: absolute;
+width: 199px;
+height: 31px;
+left: 770px;
+top: 495px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 700;
+font-size: 40px;
+line-height: 48px;
+display: flex;
+align-items: center;
+text-align: center;
+
+color: #FFFFFF;
+
+}
+.pcc{
+    gap: 30px;
+    display: flex;
+}
+.emin{
+    
+
+position: absolute;
+width: 1440px;
+height: 101px;
+left: 0px;
+top: 923px;
+background-color: #000;
+
+
+
+
+}
+footer{
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;
+}
+.rasm{
+    display: flex;
+    justify-content: end;
+    gap: 50px; 
+    width: 24px;
+    height: 24px;
+}
+
+
+
+
+
+
+
